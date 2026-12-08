@@ -41,6 +41,8 @@ External meetings, customers, investors and personal conversations are always ra
 3. Save as daily, 07:00.
    ![Schedule](docs/img/05-zeitplan.png)
 
+**Plan ahead instead:** send `My week` (today through Friday) or `Next 3 days` (the next 3 working days from tomorrow). `My week` also works as a weekly schedule, for example Monday 07:00.
+
 Schedules only run for published agents, not drafts. Sharing the agent does not copy the schedule: everyone sets up their own.
 
 **No schedule option?** Your admin has turned off scheduled prompts. Open the agent each morning and type `My day`.

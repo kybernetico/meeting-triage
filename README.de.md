@@ -41,6 +41,8 @@ Externe Termine, Kunden, Investoren und persönliche Gespräche stuft der Agent 
 3. Täglich, 07:00 Uhr, speichern.
    ![Zeitplan](docs/img/05-zeitplan.png)
 
+**Lieber vorausplanen:** `Meine Woche` (heute bis Freitag) oder `Die nächsten 3 Tage` (die nächsten 3 Arbeitstage ab morgen) senden. `Meine Woche` geht auch als wöchentlicher Zeitplan, zum Beispiel Montag, 07:00 Uhr.
+
 Der Zeitplan läuft nur für veröffentlichte Agenten, nicht für Entwürfe. Beim Teilen des Agenten wird der Zeitplan nicht mitkopiert: Jede Person richtet ihn selbst ein.
 
 **Keine Option zum Planen?** Ihr Admin hat geplante Prompts abgeschaltet. Dann öffnen Sie den Agenten morgens und tippen `Mein Tag`.
