@@ -46,7 +46,7 @@ Then, depending on the action:
   Decline note for the invite: 2 sentences, friendly, pointing to the email.
 
 At the end:
-**In meetings today:** total in hours and minutes
+**In meetings:** total in hours and minutes (for several days: "In meetings in this period")
 **Freed if you follow all proposals:** total in hours and minutes
 Note: "Nothing was sent or declined. Review the drafts and send them yourself."
 

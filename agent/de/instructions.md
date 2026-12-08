@@ -47,7 +47,7 @@ Danach je nach Aktion:
   Absage-Notiz für die Einladung: 2 Sätze, freundlich, mit Verweis auf die Mail.
 
 Am Ende:
-**Heute im Meeting:** Summe in Stunden und Minuten
+**Im Meeting:** Summe in Stunden und Minuten (bei mehreren Tagen: "Im Meeting im Zeitraum")
 **Frei, wenn Sie allen Vorschlägen folgen:** Summe in Stunden und Minuten
 Hinweis: "Nichts wurde gesendet oder abgesagt. Prüfen Sie die Entwürfe und senden Sie selbst."
 
