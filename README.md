@@ -27,6 +27,7 @@ External meetings, customers, investors and personal conversations are always ra
    - **Description**: [agent/en/description.md](agent/en/description.md)
    - **Instructions**: [agent/en/instructions.md](agent/en/instructions.md)
    - **Starter prompts**: [agent/en/starter-prompts.md](agent/en/starter-prompts.md). Enter each line separately as its own starter prompt, without the dash.
+   - **Knowledge → Work content**: switch **Outlook** off. Otherwise Copilot may show email drafts as an Outlook card and save them as real drafts in your mailbox.
    ![Configure](docs/img/02-konfigurieren.png)
 4. Click **Create** to save and publish the agent. For yourself that is enough; no sharing needed.
    ![Create](docs/img/03-erstellen.png)

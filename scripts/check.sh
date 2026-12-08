@@ -35,7 +35,7 @@ for t in "Vorbereiten" "Kürzen" "Per Mail erledigen" "Sende niemals" "Externe T
 done
 first_prompt agent/de/starter-prompts.md "Mein Tag"
 # Review fixes: external = other domain; non-organizer; 1:1; placeholders
-for t in "anderen Mail-Domain" "nicht der Organisator" "1:1" "[Platzhalter]"; do
+for t in "anderen Mail-Domain" "nicht der Organisator" "1:1" "[Platzhalter]" "niemals einen Entwurf in Outlook"; do
   has agent/de/instructions.md "$t"
 done
 
@@ -46,7 +46,7 @@ for t in "Prepare" "Shorten" "Replace with email" "Never send" "External partici
   has agent/en/instructions.md "$t"
 done
 first_prompt agent/en/starter-prompts.md "My day"
-for t in "email domain" "not the organizer" "1:1" "[placeholder]"; do
+for t in "email domain" "not the organizer" "1:1" "[placeholder]" "Never create a draft in Outlook"; do
   has agent/en/instructions.md "$t"
 done
 

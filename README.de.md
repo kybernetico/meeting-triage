@@ -27,6 +27,7 @@ Externe Termine, Kunden, Investoren und persönliche Gespräche stuft der Agent 
    - **Beschreibung**: [agent/de/description.md](agent/de/description.md)
    - **Anweisungen**: [agent/de/instructions.md](agent/de/instructions.md)
    - **Starter-Prompts**: [agent/de/starter-prompts.md](agent/de/starter-prompts.md). Jede Zeile einzeln als eigenen Starter-Prompt eintragen, ohne Spiegelstrich.
+   - **Wissen → Arbeitsinhalt**: Schalter **Outlook** ausschalten. Sonst zeigt Copilot Mail-Entwürfe teils als Outlook-Karte an und speichert sie als echte Entwürfe in Ihrem Postfach.
    ![Konfigurieren](docs/img/02-konfigurieren.png)
 4. Mit **Erstellen** speichern und den Agenten damit veröffentlichen. Für sich selbst reicht das, Teilen ist nicht nötig.
    ![Erstellen](docs/img/03-erstellen.png)
