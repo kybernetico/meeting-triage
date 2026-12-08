@@ -35,4 +35,18 @@ for t in "Vorbereiten" "Kürzen" "Per Mail erledigen" "Sende niemals" "Externe T
 done
 first_prompt agent/de/starter-prompts.md "Mein Tag"
 
+# English agent
+max_chars agent/en/instructions.md 6000
+has agent/en/description.md "by Dalibor Mitrović · https://kyberneti.co"
+for t in "Prepare" "Shorten" "Replace with email" "Never send" "External participants" "No meetings"; do
+  has agent/en/instructions.md "$t"
+done
+first_prompt agent/en/starter-prompts.md "My day"
+
+# DE and EN instructions have the same sections
+if [[ -f agent/de/instructions.md && -f agent/en/instructions.md ]]; then
+  de=$(grep -c '^## ' agent/de/instructions.md); en=$(grep -c '^## ' agent/en/instructions.md)
+  (( de == en )) || err "section count differs: de=$de en=$en"
+fi
+
 exit "$fail"
