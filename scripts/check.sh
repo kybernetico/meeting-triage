@@ -27,34 +27,17 @@ first_prompt() {
 
 has LICENSE "Attribution-ShareAlike 4.0"
 
-# German agent
-max_chars agent/de/instructions.md 6000
-has agent/de/description.md "von Dalibor Mitrović · https://kyberneti.co"
-for t in "Vorbereiten" "Kürzen" "Per Mail erledigen" "Sende niemals" "Externe Teilnehmer" "Keine Termine"; do
-  has agent/de/instructions.md "$t"
+# Agent: one agent for all languages
+max_chars agent/instructions.md 6000
+has agent/description.md "Dalibor Mitrović · https://kyberneti.co"
+for t in "Prepare" "Shorten" "Replace with email" "Never send" "External participants" "No meetings" \
+         "email domain" "not the organizer" "1:1" "[placeholder]" "Never create a draft in Outlook" \
+         "My week" "next 3 working days" "Answer in the language the user writes in" \
+         "Vorbereiten" "Per Mail erledigen" "[Platzhalter]" "Meine Woche"; do
+  has agent/instructions.md "$t"
 done
-first_prompt agent/de/starter-prompts.md "Mein Tag"
-# Review fixes: external = other domain; non-organizer; 1:1; placeholders
-for t in "anderen Mail-Domain" "nicht der Organisator" "1:1" "[Platzhalter]" "niemals einen Entwurf in Outlook" "Meine Woche" "nächsten 3 Arbeitstage"; do
-  has agent/de/instructions.md "$t"
-done
-
-# English agent
-max_chars agent/en/instructions.md 6000
-has agent/en/description.md "by Dalibor Mitrović · https://kyberneti.co"
-for t in "Prepare" "Shorten" "Replace with email" "Never send" "External participants" "No meetings"; do
-  has agent/en/instructions.md "$t"
-done
-first_prompt agent/en/starter-prompts.md "My day"
-for t in "email domain" "not the organizer" "1:1" "[placeholder]" "Never create a draft in Outlook" "My week" "next 3 working days"; do
-  has agent/en/instructions.md "$t"
-done
-
-# DE and EN instructions have the same sections
-if [[ -f agent/de/instructions.md && -f agent/en/instructions.md ]]; then
-  de=$(grep -c '^## ' agent/de/instructions.md || true); en=$(grep -c '^## ' agent/en/instructions.md || true)
-  (( de == en )) || err "section count differs: de=$de en=$en"
-fi
+first_prompt agent/starter-prompts.md "Mein Tag"
+has agent/starter-prompts.md "- My day"
 
 # line3_is FILE TEXT: line 3 (after title and blank line) is the license sentence.
 line3_is() {

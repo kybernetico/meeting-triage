@@ -12,6 +12,8 @@ The idea comes from a LinkedIn post about Mark Cuban's rule against needless mee
 
 External meetings, customers, investors and personal conversations are always rated "prepare". Not every meeting can go.
 
+One agent for every language: it answers in the language you write in and drafts each email in the language of the invite.
+
 ## Requirements
 
 - A Microsoft 365 Copilot license (not the consumer Copilot Pro)
@@ -23,10 +25,10 @@ External meetings, customers, investors and personal conversations are always ra
    ![Create agent](docs/img/01-agent-erstellen.png)
 2. Switch to the **Configure** tab.
 3. Paste:
-   - **Name**: [agent/en/name.txt](agent/en/name.txt)
-   - **Description**: [agent/en/description.md](agent/en/description.md)
-   - **Instructions**: [agent/en/instructions.md](agent/en/instructions.md)
-   - **Starter prompts**: [agent/en/starter-prompts.md](agent/en/starter-prompts.md). Enter each line separately as its own starter prompt, without the dash.
+   - **Name**: [agent/name.txt](agent/name.txt)
+   - **Description**: [agent/description.md](agent/description.md)
+   - **Instructions**: [agent/instructions.md](agent/instructions.md)
+   - **Starter prompts**: [agent/starter-prompts.md](agent/starter-prompts.md). Enter each line separately as its own starter prompt, without the dash.
    - **Knowledge → Work content**: switch **Outlook** off. Otherwise Copilot may show email drafts as an Outlook card and save them as real drafts in your mailbox.
    ![Configure](docs/img/02-konfigurieren.png)
 4. Click **Create** to save and publish the agent. For yourself that is enough; no sharing needed.
@@ -43,7 +45,7 @@ External meetings, customers, investors and personal conversations are always ra
 
 **Plan ahead instead:** send `My week` (today through Friday) or `Next 3 days` (the next 3 working days from tomorrow). `My week` also works as a weekly schedule, for example Monday 07:00.
 
-Schedules only run for published agents, not drafts. Sharing the agent does not copy the schedule: everyone sets up their own.
+A scheduled task runs at most 15 times, so a daily schedule ends after about three weeks and needs to be set up again; a weekly `My week` lasts 15 weeks. Schedules only run for published agents, not drafts. Sharing the agent does not copy the schedule: everyone sets up their own.
 
 **No schedule option?** Your admin has turned off scheduled prompts. Open the agent each morning and type `My day`.
 

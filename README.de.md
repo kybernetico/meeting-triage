@@ -12,6 +12,8 @@ Die Idee stammt aus einem LinkedIn-Post über Mark Cubans Regel gegen unnötige 
 
 Externe Termine, Kunden, Investoren und persönliche Gespräche stuft der Agent immer als "vorbereiten" ein. Nicht jedes Meeting ist verzichtbar.
 
+Ein Agent für alle Sprachen: Er antwortet in der Sprache, in der Sie schreiben, und verfasst jeden Mail-Entwurf in der Sprache der Einladung. Die Anweisungen sind auf Englisch.
+
 ## Voraussetzungen
 
 - Eine Lizenz für Microsoft 365 Copilot (nicht Copilot Pro für Privatkunden)
@@ -23,10 +25,10 @@ Externe Termine, Kunden, Investoren und persönliche Gespräche stuft der Agent 
    ![Agent erstellen](docs/img/01-agent-erstellen.png)
 2. Zum Reiter **Konfigurieren** wechseln.
 3. Einfügen:
-   - **Name**: [agent/de/name.txt](agent/de/name.txt)
-   - **Beschreibung**: [agent/de/description.md](agent/de/description.md)
-   - **Anweisungen**: [agent/de/instructions.md](agent/de/instructions.md)
-   - **Starter-Prompts**: [agent/de/starter-prompts.md](agent/de/starter-prompts.md). Jede Zeile einzeln als eigenen Starter-Prompt eintragen, ohne Spiegelstrich.
+   - **Name**: [agent/name.txt](agent/name.txt)
+   - **Beschreibung**: [agent/description.md](agent/description.md)
+   - **Anweisungen**: [agent/instructions.md](agent/instructions.md)
+   - **Starter-Prompts**: [agent/starter-prompts.md](agent/starter-prompts.md). Jede Zeile einzeln als eigenen Starter-Prompt eintragen, ohne Spiegelstrich.
    - **Wissen → Arbeitsinhalt**: Schalter **Outlook** ausschalten. Sonst zeigt Copilot Mail-Entwürfe teils als Outlook-Karte an und speichert sie als echte Entwürfe in Ihrem Postfach.
    ![Konfigurieren](docs/img/02-konfigurieren.png)
 4. Mit **Erstellen** speichern und den Agenten damit veröffentlichen. Für sich selbst reicht das, Teilen ist nicht nötig.
@@ -43,7 +45,7 @@ Externe Termine, Kunden, Investoren und persönliche Gespräche stuft der Agent 
 
 **Lieber vorausplanen:** `Meine Woche` (heute bis Freitag) oder `Die nächsten 3 Tage` (die nächsten 3 Arbeitstage ab morgen) senden. `Meine Woche` geht auch als wöchentlicher Zeitplan, zum Beispiel Montag, 07:00 Uhr.
 
-Der Zeitplan läuft nur für veröffentlichte Agenten, nicht für Entwürfe. Beim Teilen des Agenten wird der Zeitplan nicht mitkopiert: Jede Person richtet ihn selbst ein.
+Eine geplante Aufgabe läuft höchstens 15-mal: Ein täglicher Zeitplan endet also nach etwa drei Wochen und muss neu angelegt werden, ein wöchentliches `Meine Woche` hält 15 Wochen. Der Zeitplan läuft nur für veröffentlichte Agenten, nicht für Entwürfe. Beim Teilen des Agenten wird der Zeitplan nicht mitkopiert: Jede Person richtet ihn selbst ein.
 
 **Keine Option zum Planen?** Ihr Admin hat geplante Prompts abgeschaltet. Dann öffnen Sie den Agenten morgens und tippen `Mein Tag`.
 
