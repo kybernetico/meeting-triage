@@ -49,4 +49,21 @@ if [[ -f agent/de/instructions.md && -f agent/en/instructions.md ]]; then
   (( de == en )) || err "section count differs: de=$de en=$en"
 fi
 
+# line3_is FILE TEXT: line 3 (after title and blank line) is the license sentence.
+line3_is() {
+  [[ -f "$1" ]] || { err "$1 missing"; return 0; }
+  [[ "$(sed -n 3p "$1")" == "$2" ]] || err "$1 line 3 is not the license sentence"
+}
+
+# READMEs
+line3_is README.de.md "Frei nutzbar, auch in Firmen. Wer es weitergibt oder darauf aufbaut, nennt Name und Link."
+line3_is README.md "Free to use, also in companies. If you share it or build on it, name the author and link."
+for t in "Mein Tag" "veröffentlichen" "LICENSE"; do has README.de.md "$t"; done
+for t in "My day" "publish" "LICENSE"; do has README.md "$t"; done
+
+# Prompts
+for f in prompts/de/taeglich.md prompts/de/outlook-entwurf.md prompts/en/daily.md prompts/en/outlook-draft.md; do
+  [[ -s "$f" ]] || err "$f missing or empty"
+done
+
 exit "$fail"

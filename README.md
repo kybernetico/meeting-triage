@@ -1,0 +1,64 @@
+# MeetingTriage
+
+Free to use, also in companies. If you share it or build on it, name the author and link.
+
+[Deutsch](README.de.md)
+
+## What it does
+
+MeetingTriage is an agent for Microsoft 365 Copilot. Every morning it sorts your meetings: **prepare**, **shorten** or **replace with email**.
+For email candidates it writes a ready-to-send text. You read, review and send it yourself. Nothing goes out automatically, nothing gets declined.
+The idea comes from a LinkedIn post about Mark Cuban's rule against needless meetings and the Microstep "cancel, shorten or turn one meeting into an email". More in the [tutorial](https://kyberneti.co/tutorials/meeting-triage/en/01-meeting-triage/).
+
+External meetings, customers, investors and personal conversations are always rated "prepare". Not every meeting can go.
+
+## Requirements
+
+- A Microsoft 365 Copilot license (not the consumer Copilot Pro)
+- A work or school account
+
+## Set up in 2 minutes
+
+1. Open Microsoft 365 Copilot (web, Teams or app) and choose **Create agent**.
+   ![Create agent](docs/img/01-agent-erstellen.png)
+2. Switch to the **Configure** tab.
+3. Paste:
+   - **Name**: [agent/en/name.txt](agent/en/name.txt)
+   - **Description**: [agent/en/description.md](agent/en/description.md)
+   - **Instructions**: [agent/en/instructions.md](agent/en/instructions.md)
+   - **Starter prompts**: [agent/en/starter-prompts.md](agent/en/starter-prompts.md)
+   ![Configure](docs/img/02-konfigurieren.png)
+4. Click **Create** to save and publish the agent. For yourself that is enough; no sharing needed.
+   ![Create](docs/img/03-erstellen.png)
+5. Test it: send `My day` in the agent.
+   ![My day](docs/img/04-mein-tag.png)
+
+## Every morning, automatically
+
+1. Send the [daily prompt](prompts/en/daily.md) in the agent.
+2. Hover over the sent prompt and choose the schedule option.
+3. Save as daily, 07:00.
+   ![Schedule](docs/img/05-zeitplan.png)
+
+Schedules only run for published agents, not drafts. Sharing the agent does not copy the schedule: everyone sets up their own.
+
+**No schedule option?** Your admin has turned off scheduled prompts. Open the agent each morning and type `My day`.
+
+## Move the email into Outlook
+
+The agent cannot create an Outlook draft. Copy the text, or use the [Outlook prompt](prompts/en/outlook-draft.md).
+
+## Limits
+
+- Nothing is sent, declined or changed in the calendar.
+- No draft directly in Outlook.
+- Schedules are not copied when sharing.
+- The agent only sees what Copilot can access.
+
+## Planned
+
+A version B with Copilot Studio: a Teams card with buttons per meeting and real Outlook drafts.
+
+## License
+
+Texts under CC BY-SA 4.0, see [LICENSE](LICENSE). © 2026 Dalibor Mitrović · https://kyberneti.co

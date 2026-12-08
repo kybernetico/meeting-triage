@@ -1,0 +1,64 @@
+# MeetingTriage
+
+Frei nutzbar, auch in Firmen. Wer es weitergibt oder darauf aufbaut, nennt Name und Link.
+
+[English](README.md)
+
+## Was es macht
+
+MeetingTriage ist ein Agent für Microsoft 365 Copilot. Er sortiert jeden Morgen Ihre Termine: **vorbereiten**, **kürzen** oder **per Mail erledigen**.
+Für Mail-Kandidaten liefert er einen fertigen Text. Sie lesen, prüfen und senden selbst. Nichts geht automatisch raus, nichts wird abgesagt.
+Die Idee stammt aus einem LinkedIn-Post über Mark Cubans Regel gegen unnötige Meetings und dem Microstep "ein Meeting pro Tag streichen, kürzen oder zur Mail machen". Mehr dazu im [Tutorial](https://kyberneti.co/tutorials/meeting-triage/de/01-meeting-triage/).
+
+Externe Termine, Kunden, Investoren und persönliche Gespräche stuft der Agent immer als "vorbereiten" ein. Nicht jedes Meeting ist verzichtbar.
+
+## Voraussetzungen
+
+- Eine Lizenz für Microsoft 365 Copilot (nicht Copilot Pro für Privatkunden)
+- Ein Geschäfts- oder Schulkonto
+
+## Einrichten in 2 Minuten
+
+1. Microsoft 365 Copilot öffnen (Web, Teams oder App) und **Agent erstellen** wählen.
+   ![Agent erstellen](docs/img/01-agent-erstellen.png)
+2. Zum Reiter **Konfigurieren** wechseln.
+3. Einfügen:
+   - **Name**: [agent/de/name.txt](agent/de/name.txt)
+   - **Beschreibung**: [agent/de/description.md](agent/de/description.md)
+   - **Anweisungen**: [agent/de/instructions.md](agent/de/instructions.md)
+   - **Starter-Prompts**: [agent/de/starter-prompts.md](agent/de/starter-prompts.md)
+   ![Konfigurieren](docs/img/02-konfigurieren.png)
+4. Mit **Erstellen** speichern und den Agenten damit veröffentlichen. Für sich selbst reicht das, Teilen ist nicht nötig.
+   ![Erstellen](docs/img/03-erstellen.png)
+5. Testen: im Agenten `Mein Tag` senden.
+   ![Mein Tag](docs/img/04-mein-tag.png)
+
+## Jeden Morgen automatisch
+
+1. Im Agenten den [täglichen Prompt](prompts/de/taeglich.md) senden.
+2. Mit der Maus über den gesendeten Prompt fahren und die Option zum Planen wählen.
+3. Täglich, 07:00 Uhr, speichern.
+   ![Zeitplan](docs/img/05-zeitplan.png)
+
+Der Zeitplan läuft nur für veröffentlichte Agenten, nicht für Entwürfe. Beim Teilen des Agenten wird der Zeitplan nicht mitkopiert: Jede Person richtet ihn selbst ein.
+
+**Keine Option zum Planen?** Ihr Admin hat geplante Prompts abgeschaltet. Dann öffnen Sie den Agenten morgens und tippen `Mein Tag`.
+
+## Mail in Outlook übernehmen
+
+Der Agent kann keinen Outlook-Entwurf anlegen. Kopieren Sie den Text, oder nutzen Sie den [Outlook-Prompt](prompts/de/outlook-entwurf.md).
+
+## Grenzen
+
+- Nichts wird gesendet, abgesagt oder im Kalender geändert.
+- Kein Entwurf direkt in Outlook.
+- Zeitpläne werden beim Teilen nicht mitkopiert.
+- Der Agent sieht nur, worauf Copilot Zugriff hat.
+
+## Geplant
+
+Eine Version B mit Copilot Studio: Karte in Teams mit Buttons pro Termin und echten Entwürfen in Outlook.
+
+## Lizenz
+
+Texte unter CC BY-SA 4.0, siehe [LICENSE](LICENSE). © 2026 Dalibor Mitrović · https://kyberneti.co
