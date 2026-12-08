@@ -34,6 +34,10 @@ for t in "Vorbereiten" "Kürzen" "Per Mail erledigen" "Sende niemals" "Externe T
   has agent/de/instructions.md "$t"
 done
 first_prompt agent/de/starter-prompts.md "Mein Tag"
+# Review fixes: external = other domain; non-organizer; 1:1; placeholders
+for t in "anderen Mail-Domain" "nicht der Organisator" "1:1" "[Platzhalter]"; do
+  has agent/de/instructions.md "$t"
+done
 
 # English agent
 max_chars agent/en/instructions.md 6000
@@ -42,10 +46,13 @@ for t in "Prepare" "Shorten" "Replace with email" "Never send" "External partici
   has agent/en/instructions.md "$t"
 done
 first_prompt agent/en/starter-prompts.md "My day"
+for t in "email domain" "not the organizer" "1:1" "[placeholder]"; do
+  has agent/en/instructions.md "$t"
+done
 
 # DE and EN instructions have the same sections
 if [[ -f agent/de/instructions.md && -f agent/en/instructions.md ]]; then
-  de=$(grep -c '^## ' agent/de/instructions.md); en=$(grep -c '^## ' agent/en/instructions.md)
+  de=$(grep -c '^## ' agent/de/instructions.md || true); en=$(grep -c '^## ' agent/en/instructions.md || true)
   (( de == en )) || err "section count differs: de=$de en=$en"
 fi
 
@@ -58,8 +65,8 @@ line3_is() {
 # READMEs
 line3_is README.de.md "Frei nutzbar, auch in Firmen. Wer es weitergibt oder darauf aufbaut, nennt Name und Link."
 line3_is README.md "Free to use, also in companies. If you share it or build on it, name the author and link."
-for t in "Mein Tag" "veröffentlichen" "LICENSE"; do has README.de.md "$t"; done
-for t in "My day" "publish" "LICENSE"; do has README.md "$t"; done
+for t in "Mein Tag" "veröffentlichen" "LICENSE" "einzeln"; do has README.de.md "$t"; done
+for t in "My day" "publish" "LICENSE" "separately"; do has README.md "$t"; done
 
 # Prompts
 for f in prompts/de/taeglich.md prompts/de/outlook-entwurf.md prompts/en/daily.md prompts/en/outlook-draft.md; do
