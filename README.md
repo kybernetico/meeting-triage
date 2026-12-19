@@ -53,6 +53,11 @@ A scheduled task runs at most 15 times, so a daily schedule ends after about thr
 
 The agent cannot create an Outlook draft. Copy the text, or use the [Outlook prompt](prompts/en/outlook-draft.md).
 
+## Without an agent: as a prompt
+
+Without Agent Builder, copy the [prompt](prompts/meeting-triage.md) into Copilot Chat or another assistant with calendar access and type `Meeting Triage`. It holds the same instructions as the agent.
+The daily schedule is only available with the agent.
+
 ## Limits
 
 - Nothing is sent, declined or changed in the calendar.

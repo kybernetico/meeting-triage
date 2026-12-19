@@ -53,6 +53,11 @@ Eine geplante Aufgabe läuft höchstens 15-mal: Ein täglicher Zeitplan endet al
 
 Der Agent kann keinen Outlook-Entwurf anlegen. Kopieren Sie den Text, oder nutzen Sie den [Outlook-Prompt](prompts/de/outlook-entwurf.md).
 
+## Ohne Agent: als Prompt
+
+Ohne Agent Builder kopieren Sie den [Prompt](prompts/meeting-triage.md) in Copilot Chat oder einen anderen Assistenten mit Kalenderzugriff und schreiben `Meeting Triage`. Er enthält dieselben Anweisungen wie der Agent.
+Den täglichen Zeitplan gibt es nur mit dem Agenten.
+
 ## Grenzen
 
 - Nichts wird gesendet, abgesagt oder im Kalender geändert.

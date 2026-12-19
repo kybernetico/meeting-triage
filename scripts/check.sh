@@ -25,6 +25,13 @@ first_prompt() {
   [[ "$first" == "- $2" ]] || err "$1 first prompt is '$first', expected '- $2'"
 }
 
+# prompt_matches FILE INSTRUCTIONS: the four-backtick block in FILE, minus its
+# first line and the blank line after it, equals INSTRUCTIONS.
+prompt_matches() {
+  [[ -f "$1" ]] || { err "$1 missing"; return 0; }
+  diff <(awk '/^````/{n++; next} n==1' "$1" | tail -n +3) "$2" >/dev/null || err "$1 drifted from $2"
+}
+
 has LICENSE "Attribution-ShareAlike 4.0"
 
 # Agent: one agent for all languages
@@ -54,6 +61,10 @@ for t in "Meeting Triage" "publish" "LICENSE" "separately"; do has README.md "$t
 for f in prompts/de/taeglich.md prompts/de/outlook-entwurf.md prompts/en/daily.md prompts/en/outlook-draft.md; do
   [[ -s "$f" ]] || err "$f missing or empty"
 done
+
+prompt_matches prompts/meeting-triage.md agent/instructions.md
+has README.de.md "## Ohne Agent: als Prompt"
+has README.md "## Without an agent: as a prompt"
 
 # The old start phrase collides with a Microsoft feature name and must be gone.
 if grep -rniE 'mein tag|my day' agent prompts README.md README.de.md; then
