@@ -159,6 +159,7 @@ def test_new_length_bare_number_is_minutes() -> None:
     assert _new_length("Neue Dauer: 30 statt 60 Minuten") == 30
     assert _new_length("New length: 30 instead of 60 minutes") == 30
     assert _new_length("Neue Dauer: 45 Minuten (statt 60)") == 45
+    assert _new_length("Neue Länge: 30 statt 60 Minuten. Agenda: 1. Abgleich") == 30
 
 
 def test_empty_day_focus_check() -> None:

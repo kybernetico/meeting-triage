@@ -12,7 +12,7 @@ MAX_MAIL_WORDS = 120
 
 _SUBJECT = re.compile(r"^\W*(?:betreff|subject)\s*:", re.I)
 _DECLINE = re.compile(r"absage-notiz|decline note", re.I)
-_NEW_LENGTH = re.compile(r"(?:neue dauer|new length)\s*:\s*(.*)", re.I)
+_NEW_LENGTH = re.compile(r"(?:neue dauer|neue länge|new length)\s*:\s*(.*)", re.I)
 _FOCUS = re.compile(r"fokus|focus", re.I)
 _BARE = re.compile(r"\s*(\d+)\s*[\W_]*")  # "30 " before "statt 60 Minuten": minutes
 _INSTEAD = re.compile(r"\bstatt\b|\binstead of\b", re.I)
