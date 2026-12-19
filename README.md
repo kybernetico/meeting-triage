@@ -58,12 +58,17 @@ The agent cannot create an Outlook draft. Copy the text, or use the [Outlook pro
 Without Agent Builder, copy the [prompt](prompts/meeting-triage.md) into Copilot Chat or another assistant with calendar access and type `Meeting Triage`. It holds the same instructions as the agent.
 The daily schedule is only available with the agent.
 
+## Tested
+
+The rules are checked with synthetic calendars, 30 runs per round. Last round: 2026-12-19, all rules held in every answer that could be scored; 4 of 15 English runs answered in German. Details and gaps: [eval/README.md](eval/README.md).
+
 ## Limits
 
 - Nothing is sent, declined or changed in the calendar.
 - No draft directly in Outlook.
 - Schedules are not copied when sharing.
 - The agent only sees what Copilot can access.
+- If you write only `Meeting Triage`, the answer can come in the language of your meetings instead of yours. Add a sentence in your language, or use the daily prompt, to fix the language.
 
 ## Planned
 

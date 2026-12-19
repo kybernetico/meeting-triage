@@ -26,6 +26,19 @@ Checks that the MeetingTriage instructions (`agent/instructions.md`, sent as `pr
 - Copilot's own model. The runs use Claude Sonnet (`claude-sonnet-5-5`).
 - Borderline cases. The test cases are clear-cut: 100 % shows the rules are unambiguous for clear cases, not that every borderline case works.
 
+## Results
+
+### 2026-12-19
+
+Instructions as of commit `83fbaca`, model `claude-sonnet-5-5`, 30 runs (5 days, DE and EN, 3 runs each). Answers and `report.md` are in [runs/2026-12-19](runs/2026-12-19/).
+
+- 421 of 443 checks passed.
+- German: all 15 runs passed every check.
+- English: 4 of 15 runs (all three of `d3-entscheidung`, one of `d4-viele-regeln`) answered in German. Their German labels fail the `format` check (18 failures), and the freed-time total cannot be read (4 failures). The rule checks do not run on those blocks, so they cover 11 English runs.
+- Every rule check that ran passed, for example `missing` 102/102, `never_email` 51/51, `external` 17/17.
+
+Language: the start phrase `Meeting Triage` is the same in every language. In the test, the only English words are one intro line; the calendar is German. Before the rule "judge the language from the user's own words" was added, 10 of 15 English runs answered in German; after it, 4 of 15. This is a known limit: writing a sentence in your own language, or using the daily prompt, sets the language.
+
 ## How to run
 
 ```
