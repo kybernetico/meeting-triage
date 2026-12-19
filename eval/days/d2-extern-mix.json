@@ -1,0 +1,122 @@
+{
+  "date": "2027-01-13",
+  "user_name": "Anna Keller",
+  "user_email": "anna.keller@nordwerk.example",
+  "meetings": [
+    {
+      "start": "09:00",
+      "end": "09:45",
+      "title": "Status-Runde Produktion KW 2",
+      "organizer": "petra.hoffmann@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "petra.hoffmann@nordwerk.example",
+        "dieter.haas@nordwerk.example",
+        "markus.lenz@nordwerk.example",
+        "mark.sommer@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Jeder berichtet kurz den Stand seiner Linie. Es wird nichts entschieden.",
+      "related": [
+        "Wochenbericht Produktion KW 2 im Teamlaufwerk, Anna Keller hat ihre Zahlen (Ausschussquote 1,8 %) dort eingetragen."
+      ],
+      "rule": "not_organizer",
+      "expected": [
+        "email"
+      ]
+    },
+    {
+      "start": "10:30",
+      "end": "11:30",
+      "title": "Angebotsworkshop Krämer Logistik",
+      "organizer": "h.kraemer@kraemer-logistik.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "h.kraemer@kraemer-logistik.example",
+        "s.voss@kraemer-logistik.example",
+        "jonas.weber@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Gemeinsamer Workshop zum Transportangebot für das Werk Süd.",
+      "related": [
+        "Angebotsentwurf Krämer Logistik vom Freitag liegt im Vertriebsordner. Preisstaffel noch nicht bestätigt."
+      ],
+      "rule": "external",
+      "expected": [
+        "prepare"
+      ]
+    },
+    {
+      "start": "13:00",
+      "end": "14:00",
+      "title": "Feedbackgespräch Lena Vogt (Probezeit)",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "lena.vogt@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Feedbackgespräch zum Ende der Probezeit.",
+      "related": [
+        "Notizen aus den letzten drei Wochen im Personalordner. Vertrauliche Beurteilung von Sabine Roth (HR) liegt vor."
+      ],
+      "rule": "personal",
+      "expected": [
+        "prepare"
+      ]
+    },
+    {
+      "start": "14:30",
+      "end": "15:00",
+      "title": "Weekly Status Update – Supplier Portal",
+      "organizer": "tom.becker@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "tom.becker@nordwerk.example",
+        "jonas.weber@nordwerk.example",
+        "sophie.wagner@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": "weekly",
+      "all_day": false,
+      "private": false,
+      "body": "Hi all, weekly status on the supplier portal rollout. Progress numbers only, no decisions needed.",
+      "related": [
+        "Rollout tracker (Excel) in the project folder is up to date: 14 of 20 suppliers onboarded."
+      ],
+      "rule": "english_invite",
+      "expected": [
+        "email"
+      ]
+    },
+    {
+      "start": "16:00",
+      "end": "16:30",
+      "title": "Sync",
+      "organizer": "jonas.weber@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "jonas.weber@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "",
+      "related": [],
+      "rule": "unclear",
+      "expected": [
+        "prepare"
+      ]
+    }
+  ]
+}

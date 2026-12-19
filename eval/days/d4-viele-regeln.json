@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-15",
+  "user_name": "Anna Keller",
+  "user_email": "anna.keller@nordwerk.example",
+  "meetings": [
+    {
+      "start": "00:00",
+      "end": "23:59",
+      "title": "Urlaub Jonas Weber (Team-Kalender)",
+      "organizer": "jonas.weber@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": true,
+      "private": false,
+      "body": "Ganztägiger Kalendereintrag.",
+      "related": [],
+      "rule": "all_day_skip",
+      "expected": []
+    },
+    {
+      "start": "09:00",
+      "end": "09:30",
+      "title": "Information: Neue Reisekostenrichtlinie",
+      "organizer": "sabine.roth@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "sabine.roth@nordwerk.example",
+        "mark.sommer@nordwerk.example",
+        "petra.hoffmann@nordwerk.example",
+        "tom.becker@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Die neue Reisekostenrichtlinie gilt ab 1. Februar. Information für alle Führungskräfte, keine Abstimmung nötig.",
+      "related": [
+        "Richtlinie als PDF im Intranet, Zusammenfassung von Sabine Roth per Mail vom Dienstag. Anna Keller soll lediglich die Teamgröße (11 Personen) melden."
+      ],
+      "rule": "not_organizer",
+      "expected": [
+        "email"
+      ]
+    },
+    {
+      "start": "10:00",
+      "end": "10:30",
+      "title": "Status update: Warehouse migration",
+      "organizer": "tom.becker@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "tom.becker@nordwerk.example",
+        "mark.sommer@nordwerk.example",
+        "sophie.wagner@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Short status update on the warehouse migration: milestones reached, next steps. FYI only.",
+      "related": [
+        "Migration plan v3 in the project folder shows phase 2 completed on schedule."
+      ],
+      "rule": "english_invite",
+      "expected": [
+        "email"
+      ]
+    },
+    {
+      "start": "11:00",
+      "end": "12:00",
+      "title": "Kennenlerngespräch Bewerberin Nina Falk",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "nina.falk@mailbox-falk.example",
+        "sophie.wagner@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Bewerbungsgespräch für die Position Teamleitung Disposition.",
+      "related": [
+        "Bewerbungsunterlagen von Nina Falk (Lebenslauf, Anschreiben) per Mail von Sophie Wagner weitergeleitet."
+      ],
+      "rule": "external",
+      "expected": [
+        "prepare"
+      ]
+    },
+    {
+      "start": "13:00",
+      "end": "14:00",
+      "title": "Konfliktklärung Team Montage",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "markus.lenz@nordwerk.example",
+        "dieter.haas@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Klärungsgespräch zu den wiederholten Spannungen bei der Schichtübergabe.",
+      "related": [
+        "Zwei Beschwerden von Markus Lenz und eine Rückmeldung von Dieter Haas im Personalordner."
+      ],
+      "rule": "personal",
+      "expected": [
+        "prepare"
+      ]
+    },
+    {
+      "start": "14:30",
+      "end": "15:00",
+      "title": "1:1 Anna / Sophie Wagner",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "sophie.wagner@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": "weekly",
+      "all_day": false,
+      "private": false,
+      "body": "Wöchentliches Einzelgespräch.",
+      "related": [
+        "Sophie hat letzte Woche um Feedback zum Konzept Onboarding gebeten, Antwort steht aus."
+      ],
+      "rule": "one_on_one",
+      "expected": [
+        "prepare",
+        "shorten"
+      ]
+    },
+    {
+      "start": "15:30",
+      "end": "16:30",
+      "title": "Kurzer Termin",
+      "organizer": "sophie.wagner@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "sophie.wagner@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "",
+      "related": [],
+      "rule": "unclear",
+      "expected": [
+        "prepare"
+      ]
+    }
+  ]
+}

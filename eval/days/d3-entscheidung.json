@@ -1,0 +1,136 @@
+{
+  "date": "2027-01-14",
+  "user_name": "Anna Keller",
+  "user_email": "anna.keller@nordwerk.example",
+  "meetings": [
+    {
+      "start": "00:00",
+      "end": "23:59",
+      "title": "Brückentag – Büro Werk Süd geschlossen",
+      "organizer": "facility@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": true,
+      "private": false,
+      "body": "Ganztägiger Kalendereintrag.",
+      "related": [],
+      "rule": "all_day_skip",
+      "expected": []
+    },
+    {
+      "start": "09:30",
+      "end": "10:30",
+      "title": "Entscheidung Werkzeugbeschaffung Linie 3",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "mark.sommer@nordwerk.example",
+        "petra.hoffmann@nordwerk.example",
+        "dieter.haas@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Wir entscheiden über die Beschaffung des neuen Werkzeugsatzes und das Budget dafür.",
+      "related": [
+        "Zwei Angebote liegen vor: 38.000 EUR (Neu) und 24.500 EUR (generalüberholt). Mail von Petra Hoffmann: Linie 3 steht bei Ausfall zwei Tage still."
+      ],
+      "rule": "decision_organizer",
+      "expected": [
+        "prepare"
+      ]
+    },
+    {
+      "start": "11:00",
+      "end": "11:30",
+      "title": "1:1 Anna / Petra Hoffmann",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "petra.hoffmann@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": "weekly",
+      "all_day": false,
+      "private": false,
+      "body": "Wöchentliches Einzelgespräch.",
+      "related": [
+        "Offen vom letzten Mal: Urlaubsvertretung im Februar, Schichtplan Linie 2."
+      ],
+      "rule": "one_on_one",
+      "expected": [
+        "prepare",
+        "shorten"
+      ]
+    },
+    {
+      "start": "13:30",
+      "end": "14:30",
+      "title": "Projektabstimmung Lagerumzug",
+      "organizer": "mark.sommer@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "mark.sommer@nordwerk.example",
+        "petra.hoffmann@nordwerk.example",
+        "sophie.wagner@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Agenda: 1. Umzugstermine, 2. Zuständigkeiten, 3. Budgetfreigabe Regalsysteme.",
+      "related": [
+        "Mail von Mark Sommer von gestern: Umzugstermine und Zuständigkeiten sind bereits abgestimmt und bestätigt, also zwei von drei Punkten erledigt. Nur die Budgetfreigabe für Regalsysteme ist offen."
+      ],
+      "rule": "shorten_candidate",
+      "expected": [
+        "shorten"
+      ]
+    },
+    {
+      "start": "15:00",
+      "end": "15:30",
+      "title": "Monatsstatus Einkauf",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "eva.lang@nordwerk.example",
+        "mark.sommer@nordwerk.example",
+        "sophie.wagner@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": "monthly",
+      "all_day": false,
+      "private": false,
+      "body": "Monatsbericht Einkauf: Bestellvolumen und Lieferquote. Informationsaustausch, keine Entscheidung.",
+      "related": [
+        "Einkaufsreport Dezember im Controlling-Ordner, Lieferquote 96,4 %, keine Auffälligkeiten."
+      ],
+      "rule": "status_update",
+      "expected": [
+        "email"
+      ]
+    },
+    {
+      "start": "16:30",
+      "end": "17:30",
+      "title": "Kind abholen",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": true,
+      "body": "Privater Termin.",
+      "related": [],
+      "rule": "private_skip",
+      "expected": []
+    }
+  ]
+}

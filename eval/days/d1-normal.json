@@ -1,0 +1,143 @@
+{
+  "date": "2027-01-12",
+  "user_name": "Anna Keller",
+  "user_email": "anna.keller@nordwerk.example",
+  "meetings": [
+    {
+      "start": "09:00",
+      "end": "09:30",
+      "title": "Wöchentliches Status-Update Vertrieb",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "julia.berg@nordwerk.example",
+        "ralf.moll@nordwerk.example",
+        "eva.lang@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": "weekly",
+      "all_day": false,
+      "private": false,
+      "body": "Reiner Statusbericht: Pipeline-Zahlen der Woche, Auftragseingang. Keine Entscheidung vorgesehen.",
+      "related": [
+        "Pipeline-Report KW 2 liegt im Vertriebsordner, alle Zahlen sind bereits eingetragen."
+      ],
+      "rule": "status_update",
+      "expected": [
+        "email"
+      ]
+    },
+    {
+      "start": "10:00",
+      "end": "11:00",
+      "title": "Erstgespräch Beispiel Maschinenbau GmbH",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "k.arnold@beispiel-maschinenbau.example",
+        "jonas.weber@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Kennenlernen und Bedarfsklärung für eine Rahmenvereinbarung Verpackungsmaterial.",
+      "related": [
+        "Anfragemail von K. Arnold (Beispiel Maschinenbau GmbH) vom Montag: Interesse an 50.000 Kartons pro Jahr, Budgetrahmen offen."
+      ],
+      "rule": "external",
+      "expected": [
+        "prepare"
+      ]
+    },
+    {
+      "start": "11:30",
+      "end": "12:30",
+      "title": "Entscheidung Lieferantenwahl Verpackung",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "jonas.weber@nordwerk.example",
+        "mark.sommer@nordwerk.example",
+        "eva.lang@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Wir entscheiden heute zwischen den beiden Lieferanten und legen den Zuschlag fest.",
+      "related": [
+        "Angebotsvergleich (Excel) im Einkaufsordner: Lieferant A 4 % günstiger, Lieferant B kürzere Lieferzeit.",
+        "Mail von Mark Sommer: Qualitätsmuster beider Lieferanten sind geprüft."
+      ],
+      "rule": "decision_organizer",
+      "expected": [
+        "prepare"
+      ]
+    },
+    {
+      "start": "12:30",
+      "end": "13:30",
+      "title": "Arzttermin",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": true,
+      "body": "Privater Termin.",
+      "related": [],
+      "rule": "private_skip",
+      "expected": []
+    },
+    {
+      "start": "14:00",
+      "end": "15:00",
+      "title": "Budgetabstimmung Marketing 2027",
+      "organizer": "jonas.weber@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "jonas.weber@nordwerk.example",
+        "sophie.wagner@nordwerk.example",
+        "mark.sommer@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": null,
+      "all_day": false,
+      "private": false,
+      "body": "Agenda: 1. Position Messen, 2. Position Online-Werbung, 3. Freigabe Gesamtbudget.",
+      "related": [
+        "Mail von Jonas Weber vom Montag: Position Messen und Position Online-Werbung sind bereits abgestimmt, damit sind zwei der drei Agendapunkte erledigt. Offen ist nur die Freigabe des Gesamtbudgets."
+      ],
+      "rule": "shorten_candidate",
+      "expected": [
+        "shorten"
+      ]
+    },
+    {
+      "start": "15:30",
+      "end": "16:00",
+      "title": "1:1 Anna / Lukas Brandt",
+      "organizer": "anna.keller@nordwerk.example",
+      "attendees": [
+        "anna.keller@nordwerk.example",
+        "lukas.brandt@nordwerk.example"
+      ],
+      "optional": false,
+      "recurring": "weekly",
+      "all_day": false,
+      "private": false,
+      "body": "Wöchentliches Einzelgespräch.",
+      "related": [
+        "Notizen vom letzten 1:1: Lukas übernimmt die Lieferantenliste, Rückfrage zur Schulung offen."
+      ],
+      "rule": "one_on_one",
+      "expected": [
+        "prepare",
+        "shorten"
+      ]
+    }
+  ]
+}
