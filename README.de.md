@@ -33,8 +33,8 @@ Ein Agent für alle Sprachen: Er antwortet in der Sprache, in der Sie schreiben,
    ![Konfigurieren](docs/img/02-konfigurieren.png)
 4. Mit **Erstellen** speichern und den Agenten damit veröffentlichen. Für sich selbst reicht das, Teilen ist nicht nötig.
    ![Erstellen](docs/img/03-erstellen.png)
-5. Testen: im Agenten `Mein Tag` senden.
-   ![Mein Tag](docs/img/04-mein-tag.png)
+5. Testen: im Agenten `Meeting Triage` senden.
+   ![Meeting Triage](docs/img/04-meeting-triage.png)
 
 ## Jeden Morgen automatisch
 
@@ -47,7 +47,7 @@ Ein Agent für alle Sprachen: Er antwortet in der Sprache, in der Sie schreiben,
 
 Eine geplante Aufgabe läuft höchstens 15-mal: Ein täglicher Zeitplan endet also nach etwa drei Wochen und muss neu angelegt werden, ein wöchentliches `Meine Woche` hält 15 Wochen. Der Zeitplan läuft nur für veröffentlichte Agenten, nicht für Entwürfe. Beim Teilen des Agenten wird der Zeitplan nicht mitkopiert: Jede Person richtet ihn selbst ein.
 
-**Keine Option zum Planen?** Ihr Admin hat geplante Prompts abgeschaltet. Dann öffnen Sie den Agenten morgens und tippen `Mein Tag`.
+**Keine Option zum Planen?** Ihr Admin hat geplante Prompts abgeschaltet. Dann öffnen Sie den Agenten morgens und tippen `Meeting Triage`.
 
 ## Mail in Outlook übernehmen
 

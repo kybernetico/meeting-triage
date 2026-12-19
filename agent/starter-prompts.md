@@ -1,7 +1,6 @@
 # Starter prompts
 
-- Mein Tag
-- My day
+- Meeting Triage
 - Meine Woche
 - My week
 - Die nächsten 3 Tage

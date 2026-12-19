@@ -33,8 +33,8 @@ One agent for every language: it answers in the language you write in and drafts
    ![Configure](docs/img/02-konfigurieren.png)
 4. Click **Create** to save and publish the agent. For yourself that is enough; no sharing needed.
    ![Create](docs/img/03-erstellen.png)
-5. Test it: send `My day` in the agent.
-   ![My day](docs/img/04-mein-tag.png)
+5. Test it: send `Meeting Triage` in the agent.
+   ![Meeting Triage](docs/img/04-meeting-triage.png)
 
 ## Every morning, automatically
 
@@ -47,7 +47,7 @@ One agent for every language: it answers in the language you write in and drafts
 
 A scheduled task runs at most 15 times, so a daily schedule ends after about three weeks and needs to be set up again; a weekly `My week` lasts 15 weeks. Schedules only run for published agents, not drafts. Sharing the agent does not copy the schedule: everyone sets up their own.
 
-**No schedule option?** Your admin has turned off scheduled prompts. Open the agent each morning and type `My day`.
+**No schedule option?** Your admin has turned off scheduled prompts. Open the agent each morning and type `Meeting Triage`.
 
 ## Move the email into Outlook
 

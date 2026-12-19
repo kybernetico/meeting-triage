@@ -36,8 +36,7 @@ for t in "Prepare" "Shorten" "Replace with email" "Never send" "External partici
          "Vorbereiten" "Per Mail erledigen" "[Platzhalter]" "Meine Woche"; do
   has agent/instructions.md "$t"
 done
-first_prompt agent/starter-prompts.md "Mein Tag"
-has agent/starter-prompts.md "- My day"
+first_prompt agent/starter-prompts.md "Meeting Triage"
 
 # line3_is FILE TEXT: line 3 (after title and blank line) is the license sentence.
 line3_is() {
@@ -48,12 +47,17 @@ line3_is() {
 # READMEs
 line3_is README.de.md "Frei nutzbar, auch in Firmen. Wer es weitergibt oder darauf aufbaut, nennt Name und Link."
 line3_is README.md "Free to use, also in companies. If you share it or build on it, name the author and link."
-for t in "Mein Tag" "veröffentlichen" "LICENSE" "einzeln"; do has README.de.md "$t"; done
-for t in "My day" "publish" "LICENSE" "separately"; do has README.md "$t"; done
+for t in "Meeting Triage" "veröffentlichen" "LICENSE" "einzeln"; do has README.de.md "$t"; done
+for t in "Meeting Triage" "publish" "LICENSE" "separately"; do has README.md "$t"; done
 
 # Prompts
 for f in prompts/de/taeglich.md prompts/de/outlook-entwurf.md prompts/en/daily.md prompts/en/outlook-draft.md; do
   [[ -s "$f" ]] || err "$f missing or empty"
 done
+
+# The old start phrase collides with a Microsoft feature name and must be gone.
+if grep -rniE 'mein tag|my day' agent prompts README.md README.de.md; then
+  err "old start phrase 'Mein Tag' / 'My day' still present"
+fi
 
 exit "$fail"

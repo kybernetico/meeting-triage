@@ -20,5 +20,7 @@ Run 2026-12-08 with one agent (English instructions, answers in the user's langu
 Earlier finding: with Outlook on, Copilot rendered emails as an Outlook card and saved them as real drafts; the code-block rule alone still produced a card in 1 of 4 runs. A real-calendar run of `Meine Woche` worked with Outlook off.
 
 Screenshots for the READMEs, saved in `docs/img/`:
-`01-agent-erstellen.png`, `02-konfigurieren.png`, `03-erstellen.png`, `04-mein-tag.png`, `05-zeitplan.png`.
+`01-agent-erstellen.png`, `02-konfigurieren.png`, `03-erstellen.png`, `04-meeting-triage.png`, `05-zeitplan.png`.
 Remove or blur names, email addresses and meeting titles from real calendars.
+
+Screenshot 04 still shows the old start phrase; retake it.
